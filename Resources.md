@@ -2,8 +2,6 @@ Not everything will be included here, but it gives a good starting point dependi
 
 ## General Information
 
-- [Terminology](/terms/)
-  - Covers some vocabulary you might see, especially the ones we use often.
 - [Competition](/competition/)
   - Goes over what is a regional, what is worlds, and how they work.
 - [Scouting](/scouting/)
