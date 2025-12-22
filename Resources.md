@@ -2,7 +2,7 @@ Not everything will be included here, but it gives a good starting point dependi
 
 ## General Information
 
-- [Competition](/competition/)
+- [Competition](https://github.com/BadRobots1014/pybase-2026/wiki/Competition)
   - Goes over what is a regional, what is worlds, and how they work.
 - [Scouting](/scouting/)
   - The importance of scouting, and the reasons we do it.
