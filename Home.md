@@ -1,5 +1,3 @@
-# Welcome to Bad Robots 1014
-
 This wiki is designed to document information and lessons that the team has learned in a centralized place.
 If you're not from Team 1014, you are still welcome to read what we have to share.
 
