@@ -53,5 +53,5 @@ a mentor or another student on the team for a link to join / receive an invitati
 
 ## What else is there to know?
 
-There is no specific order to how you should read the documentation, but I recommend checking out the [resources](/resources/) page
+There is no specific order to how you should read the documentation, but I recommend checking out the [resources](https://github.com/BadRobots1014/pybase-2026/wiki/Resources) page
 to get a short but explicit description on how to find things. Think of it like a table of contents, but with descriptions.
