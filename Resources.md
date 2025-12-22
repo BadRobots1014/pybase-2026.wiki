@@ -24,14 +24,14 @@ means you want to focus on building parts, rather then focusing on writing the c
 
 The Mechanical Group is a catch-all for a focus on building a piece, part, or anything physical.
 
-- [Intro to Mechanical](/mechanical/intro/)
+- [Intro to Mechanical](/mechanical/intro/) (TODO)
   - An explaination of what mechanical does, their goals, expectations, and their process.
 
 ### Programming Group
 
 The Programming Group is a catch-all for anything writing code, or anything with computers.
 
-- [Intro to Programming](/programming/intro/)
+- [Intro to Programming](/programming/intro/) (TODO)
   - An explaination of what programmers do, their goals, expectations, and their process.
 
 ### Electrical Group
@@ -40,6 +40,6 @@ We don't technically have an electrical group, but for sorting the documentation
 way to do so. It should be noted electrical **falls under the programming group** purely because of
 it's importance for the programming group.
 
-- [Intro to Electrical](/electrical/intro/)
+- [Intro to Electrical](/electrical/intro/) (TODO)
   - An explaination of what electrical does, their goals, expectations, and their process.
 
