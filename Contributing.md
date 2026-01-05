@@ -422,4 +422,4 @@ git push
 
 The workflow outlined above covers the vast majority of tasks you will perform while contributing to the codebase. While there can be complex edge cases, most daily operations are simple and repeatable.
 
-If you encounter an error you cannot resolve or a situation not covered in this guide, do not hesitate to reach out to returning members or mentors for assistance.****
+If you encounter an error you cannot resolve or a situation not covered in this guide, don't hesitate to reach out to returning members or mentors for assistance.
