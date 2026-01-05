@@ -1,5 +1,5 @@
 There are two guides on this page.
-- [Contributing To The Wiki](https://github.com/BadRobots1014/pybase-2026/wiki/Contributing#contributing-to-the-code)
+- [Contributing To The Wiki](https://github.com/BadRobots1014/pybase-2026/wiki/Contributing#contributing-to-the-wiki)
 - [Contributing To The Code](https://github.com/BadRobots1014/pybase-2026/wiki/Contributing#contributing-to-the-code)
 
 ## Contributing To The Wiki
