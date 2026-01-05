@@ -1,3 +1,29 @@
+There are two guides on this page.
+- [Contributing To The Wiki](https://github.com/BadRobots1014/pybase-2026/wiki/Contributing/contributing-to-the-wiki)
+- [Contributing To The Code](https://github.com/BadRobots1014/pybase-2026/wiki/Contributing/contributing-to-the-code)
+
+## Contributing To The Wiki
+
+We keep a wiki so we don't have to relearn the same hard lessons every year. Starting from scratch as a new member is pretty intimidating, so having a central spot to check out why we made certain decisions or how we do things is a huge help for everyone—new and old.
+
+> [!IMPORTANT]
+> If you feel like something is missing, please just add it! Spending 15 to 30 minutes documenting a project now will save someone else
+> hours of frustration later. Trust us on this one.
+
+### A. Deciding if it needs to be documented
+
+There are basically two ways to record info. The best one to use just depends on what you're trying to explain.
+
+- **Inline comments** are for the "nitty-gritty" inside the code. Use these to explain **why** a specific line exists or how a single function works so the next person reading your code isn't confused.
+
+   - Examples: What a `function()` and its parameters do, why you used `x` instead of `y`, or clarifying a weird-looking block of code.
+
+- **Wiki documents** are for the "big picture." Use these to explain **broad design choices** and how complex systems work together.
+
+   - Examples: Why we split hardware into `impl` and `abstract`, how PID tuning works, or what `NetworkTables` are used for.
+
+Think of it this way: **Comments** change fast to keep up with our code updates, while the **Wiki** changes to make sure the whole team is on the same page.
+
 ## Contributing To The Code
 
 This guide provides a comprehensive walkthrough for setting up your development environment and contributing to any of the codebases. Following these steps ensures that our team maintains a consistent workflow and high code quality.
