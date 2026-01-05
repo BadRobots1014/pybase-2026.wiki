@@ -51,7 +51,7 @@ a mentor or another student on the team for a link to join / receive an invitati
   reduce the work we have to do once season starts.
 </details>
 
-## What else is there to know?
+## [What else is there to know?](https://github.com/BadRobots1014/pybase-2026/wiki/Resources)
 
 There is no specific order to how you should read the documentation, but I recommend checking out the [resources](https://github.com/BadRobots1014/pybase-2026/wiki/Resources) page
 to get a short but explicit description on how to find things. Think of it like a table of contents, but with descriptions.
