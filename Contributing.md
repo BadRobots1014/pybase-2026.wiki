@@ -1,6 +1,10 @@
-## Contributing to the codebase
+## Contributing To The Code
 
-This guide serves as a starting point for contributing to the robot code. Since we are using Python, the barrier to entry is lower than in previous years. Please note that setup instructions differ slightly between Linux and Windows.
+This guide provides a comprehensive walkthrough for setting up your development environment and contributing to any of the codebases. Following these steps ensures that our team maintains a consistent workflow and high code quality.
+
+> [!NOTE]
+> While the core logic remains the same, specific setup commands and file paths differ slightly between Windows and Linux.
+> Ensure you are following the instructions specific to your operating system.
 
 ### A. Download Python
 
@@ -414,6 +418,8 @@ git push
 > [!IMPORTANT]
 > Always **pull** before you **push**. Both Github Desktop and Git will warn you when you push, but when working with a team it is a good habit to have.
 
-### Repeat
+### Summary
 
-These steps will carry you through most of steps needed to contribute to the codebase. They're repeated at different points and for the most part all you need.
+The workflow outlined above covers the vast majority of tasks you will perform while contributing to the codebase. While there can be complex edge cases, most daily operations are simple and repeatable.
+
+If you encounter an error you cannot resolve or a situation not covered in this guide, do not hesitate to reach out to returning members or mentors for assistance.****
