@@ -4,6 +4,7 @@ If you're not from Team 1014, you are still welcome to read what we have to shar
 ## General Information
 
 - [Welcome to Team 1014](https://github.com/BadRobots1014/pybase-2026/wiki#welcome-to-team-1014)
+  - Introduction to the team and FRC.
 - [Competition](https://github.com/BadRobots1014/pybase-2026/wiki/Competition)
   - Goes over what is a regional, what is worlds, and how they work.
 - [Scouting](/scouting/) (TODO)
@@ -45,9 +46,9 @@ it's importance for the programming group.
 - [Intro to Electrical](/electrical/intro/) (TODO)
   - An explaination of what electrical does, their goals, expectations, and their process.
 
+[^ Back To Top ^](https://github.com/BadRobots1014/pybase-2026/wiki#general-information)
 
 ***
-
 
 ## Welcome to Team 1014
 
