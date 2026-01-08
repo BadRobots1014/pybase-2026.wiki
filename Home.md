@@ -77,7 +77,7 @@ the...incredibly specific...details.
 ### The (rough) timeline
 
 Teams are given roughly **1-2 months before** regional events start, and these events last roughly **6 weeks**. A robot doesn't need to be
-finalized by week 1, but the goal is to have a fully built robot by then so things can be tweaked and tuned before we go to a regional. On average,
+finalized by week 1, but the goal is to have a fully built robot roughly 2 weeks before competition, so things can be tweaked and tuned before we go to a regional. On average,
 our team only goes to two competitions in a season.
 
 When it comes to meeting times, the mentors will send out a schedule for when the team meets. As of 2026, we use **GroupMe** and **Schoology**
