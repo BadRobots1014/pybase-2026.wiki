@@ -195,7 +195,7 @@ The most important part of a commit is the title. In a perfect world, we would u
 
 3. **Keep Titles Short**: Do not write a paragraph in the title. If you need more detail, add it to the description field.
 
-4. **Commit Often**. This just comes down to experience. I recommend you do so after you make a change to anything (e.g. updating a function, changing constants).
+4. **Commit Often**. This just comes down to experience. I recommend you do so after you make **and test** a change to anything (e.g. updating a function, changing constants).
 
 Once you have written your title, click the Commit button in the bottom left. It is **better to write too many commits than too few**. It makes tracking changes significantly easier.
 
