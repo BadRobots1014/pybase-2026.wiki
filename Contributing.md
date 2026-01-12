@@ -123,10 +123,16 @@ py -3.13 -m venv venv/
 venv\Scripts\activate
 ```
 
-3. Install the required robot libraries:
+3. Install robotpy:
 
 ```bash
 pip install robotpy[all]
+```
+
+4. Install remaining dependencies not included in robotpy:
+
+```bash
+robotpy sync
 ```
 
 </details>
@@ -135,7 +141,7 @@ pip install robotpy[all]
 
 <details>
 
-Create the virtual environment:
+1. Create the virtual environment:
 
 ```bash
 python -m venv venv/
@@ -155,10 +161,16 @@ source venv/bin/activate
 source venv/bin/activate.fish
 ```
 
-Install the required robot libraries:
+3. Install robotpy:
 
 ```bash
 pip install robotpy[all]
+```
+
+4. Install remaining dependencies not included in robotpy:
+
+```bash
+robotpy sync
 ```
 
 </details>
